@@ -7,6 +7,30 @@
 Firebase es una plataforma digital diseñada por Google para facilitar el desarrollo de aplicaciones web y móviles de manera rápida y eficiente, con el objetivo de mejorar el rendimiento mediante la implementación de las diferentes herramientas que harán a la aplicación mucho más manejable, segura y fácil de utilizar para los usuarios.
 
 ## ¿Cómo se configuró la base de datos con Firebase?
+### Creacion de proyecto de Firebase y aplicación (Web).
+Ya estando en la página principal de Firebase selecionamos el botón de consola como se puede observar a continuación para poder crear nuestro proyecto.
+
+![image](https://user-images.githubusercontent.com/64823850/202095938-62e26b7f-7e1c-4aa0-87f1-d773fe5864da.png)
+
+Luego se nos debe de presentar está página y le selecionamos el botón agregar proyecto, donde nos van a solicitar el nombre del proyecto, habilitar el Google Analytics para este proyecto, y por último configurar el Google Analytics.
+
+![image](https://user-images.githubusercontent.com/64823850/202096863-a0b6180d-4317-4357-85ef-43fe278199d4.png)
+
+Ya con nuestro proyecto creado se nos va a presentar la siguiente página y vamos a selecionar agregar app, para que se nos despliegue un menu donde vamos a selecionar Web. Registamos nuestra app asignandole un nombre y confirmando la información que se nos es consultada.
+
+![image](https://user-images.githubusercontent.com/64823850/202098160-db40cff5-da39-4266-bfcb-e859308f3053.png)
+![image](https://user-images.githubusercontent.com/64823850/202098297-5f27f0fb-a8b8-4c83-8ceb-dbe0c30d63ef.png)
+A partir de esta fase podemos comenzar a trabajar con nuestra base de datos.
+
+### Configuramos nuestra base de datos
+Accedemos a la pestaña que indica todos los productos y accedemos a la pestaña Realtime Database
+![image](https://user-images.githubusercontent.com/64823850/202099957-5b0094f8-bddd-406f-8cbd-69cd4d72d59b.png)
+
+En la pesataña Realtime Database le tocamos al botón "Crear una base de datos" e ingresamos la ubicación en Estados Unidos y la configuramos en modo de prueba.
+
+![image](https://user-images.githubusercontent.com/64823850/202099776-7bf80e3b-d986-4563-b855-5f7994a2b082.png)
+
+
 
 
 ## Llaves para el acceso a la base de datos
