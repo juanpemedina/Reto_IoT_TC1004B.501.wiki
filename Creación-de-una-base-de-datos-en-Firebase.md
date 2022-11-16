@@ -43,13 +43,13 @@ Este debería de ser el resultado final.
 
 ## Llaves para el acceso a la base de datos
 
-*  apiKey: "AIzaSyAzXLpt54jZP6Q3yUQoEYq2A-v_0vDQix8",
-*   authDomain: "si-quieres-te-la-saco.firebaseapp.com",
-*   databaseURL: "https://si-quieres-te-la-saco-default-rtdb.firebaseio.com",
-*   projectId: "si-quieres-te-la-saco",
-*   storageBucket: "si-quieres-te-la-saco.appspot.com",
-*   messagingSenderId: "1095716845856",
-*   appId: "1:1095716845856:web:8cb684d054ee5c2ddd3f45",
+*  apiKey: "AIzaSyAzXLpt54jZP6Q3yUQoEYq2A-v_0vDQix8"
+*   authDomain: "si-quieres-te-la-saco.firebaseapp.com"
+*   databaseURL: "https://si-quieres-te-la-saco-default-rtdb.firebaseio.com"
+*   projectId: "si-quieres-te-la-saco"
+*   storageBucket: "si-quieres-te-la-saco.appspot.com"
+*   messagingSenderId: "1095716845856"
+*   appId: "1:1095716845856:web:8cb684d054ee5c2ddd3f45"
 *   measurementId: "G-MSZ11G7GG9"
 
 
