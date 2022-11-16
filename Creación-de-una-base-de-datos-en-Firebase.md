@@ -35,9 +35,11 @@ Ya creada y configurada nuestra base de datos debemos de acceder al apartado de 
 ![image](https://user-images.githubusercontent.com/64823850/202101344-917eb20d-6c36-470c-94d7-b1c924532913.png)
 
 ### Authentication (Autenticación)
-
-
-
+Para poder darle de alta a los usuarios debemos de configurar el Sign-In method que se encuentra en el apartado de authentication que se encuentra en el apartado de compilación.
+![image](https://user-images.githubusercontent.com/64823850/202255254-40c9ca56-5807-43cf-8c43-4b10d2049e0c.png)
+Utilizando un script de Python podemos configurar un proveedor anónimo y desde Fyrebase podemos ingresar nuestro proveedor nativo.
+![image](https://user-images.githubusercontent.com/64823850/202255691-402c2a51-d8e0-4c60-b347-407cb18c4925.png)
+Este debería de ser el resultado final. 
 
 ## Llaves para el acceso a la base de datos
 
