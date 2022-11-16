@@ -26,10 +26,13 @@ A partir de esta fase podemos comenzar a trabajar con nuestra base de datos.
 Accedemos a la pestaña que indica todos los productos y accedemos a la pestaña Realtime Database
 ![image](https://user-images.githubusercontent.com/64823850/202099957-5b0094f8-bddd-406f-8cbd-69cd4d72d59b.png)
 
-En la pesataña Realtime Database le tocamos al botón "Crear una base de datos" e ingresamos la ubicación en Estados Unidos y la configuramos en modo de prueba.
+En la pesataña Realtime Database le tocamos al botón "Crear una base de datos" e ingresamos la ubicación en Estados Unidos y lo configuramos en modo de prueba.
 
 ![image](https://user-images.githubusercontent.com/64823850/202099776-7bf80e3b-d986-4563-b855-5f7994a2b082.png)
 
+Ya creada y configurada nuestra base de datos debemos de acceder al apartado de Reglas para configurarlo. Se debe de acceder la siguiente información con el fin de habilitar la escritura y lectura de la base de datos.
+
+![image](https://user-images.githubusercontent.com/64823850/202101344-917eb20d-6c36-470c-94d7-b1c924532913.png)
 
 
 
