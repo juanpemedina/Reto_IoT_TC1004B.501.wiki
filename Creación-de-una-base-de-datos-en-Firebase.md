@@ -4,7 +4,7 @@
 * [Llaves para el acceso a la base de datos](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Creaci%C3%B3n-de-una-base-de-datos-en-Firebase#llaves-para-el-acceso-a-la-base-de-datos)
 
 ## ¿Qué es Firebase?
-Firebase es una plataforma digital diseñada por Google para facilitar el desarrollo de aplicaciones web y móviles de manera rápida y eficiente, con el objetivo de mejorar el rendimiento mediante la implementación de las diferentes herramientas que harán quela aplicación sea mucho más manejable, segura y fácil de utilizar para los usuarios.
+Firebase es una plataforma digital diseñada por Google para facilitar el desarrollo de aplicaciones web y móviles de manera rápida y eficiente, con el objetivo de mejorar el rendimiento mediante la implementación de las diferentes herramientas que harán a la aplicación mucho más manejable, segura y fácil de utilizar para los usuarios.
 
 ## ¿Cómo se configuró la base de datos con Firebase?
 
