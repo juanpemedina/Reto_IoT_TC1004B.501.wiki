@@ -1,7 +1,7 @@
 # Contenidos
-* Acerca de Python y las librerias utilizadas
-* Lectura de Base de Datos usando Firebase 
-* Escritura de Base de Datos usando Firebase
+* [Acerca de Python y las librerias utilizadas](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Python#acerca-de-python-y-las-librerias-utilizadas)
+* [Lectura de Base de Datos usando Firebase](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Python#lectura-de-base-de-datos-usando-python) 
+* [Escritura de Base de Datos usando Firebase](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Python#escritura-de-base-de-datos-usando-python)
 ## Acerca de Python y las librerias utilizadas
 ### Python
 Python es un lenguaje de programación gratuito muy utilizado en distintas areas como: aplicaciones web, desarrollo de software, ciencia de datos y el machine learning (ML). Python es eficiente y fácil de aprender, además de que se puede ejecutar en muchas plataformas diferentes.
