@@ -17,6 +17,12 @@ Debemos de aceptar los términos y servicios para que luego se despliegue la ima
 Se nos pide asignarle un nombre al proyecto para poder guardarlo y comenzar a trabajar.
 ![image](https://user-images.githubusercontent.com/64823850/202488235-c7ba96cb-ff1b-4064-bdb0-b41d72c3fcb0.png)
 
-Se te va a abrir esta pestaña y vamos a configurar la app de la siguiente manera:
+Se te va a abrir esta pestaña y vamos a configurar la app de la siguiente manera utilizando los componentes "button", "label", "textBox", y "FirebaseDB":
 ![image](https://user-images.githubusercontent.com/64823850/202488801-ca923017-38a7-4c7b-bd78-67d8e1c93a24.png)
+El componente "button" se va a usar para enviar la información a la base de datos
+El componente "label" se va a usar para identificar que se esta leyendo de la base de datos (texto que no va a cambiar).
+El componente "textBox" se va a usar para poder leer la información de la base de datos
+El componente "FireBaseDB" se va a usar para ingresar la información a la base de datos que serían la "FirebaseToken" y "FirebaseURL")
+
+### Creación de de la app
 
