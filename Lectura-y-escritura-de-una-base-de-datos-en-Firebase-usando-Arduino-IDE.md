@@ -1,8 +1,8 @@
 # Contenido
-* (ESP32)[https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#esp32]
-* (Conectar ESP32 al internet)[https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#conectar-esp32-al-internet]
-* (Asignar nuestra base de datos en Firebase)[https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#asignar-nuestra-base-de-datos-en-firebase]
-* (Enviar información a Firebase)[https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#enviar-informaci%C3%B3n-a-firebase]
+* [ESP 32](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#esp32)
+* [Conectar ESP32 al internet](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#conectar-esp32-al-internet)
+* [Asignar nuestra base de datos en Firebase](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#asignar-nuestra-base-de-datos-en-firebase)
+* [Enviar información a Firebase](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#enviar-informaci%C3%B3n-a-firebase)
 
 ## ESP32
 Para comenzar necesitamos una placa ESP32, esta placa es capaz de conectarse al internet y mandar información a traves de la red. 
