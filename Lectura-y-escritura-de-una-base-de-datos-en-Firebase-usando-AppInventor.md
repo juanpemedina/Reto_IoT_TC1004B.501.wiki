@@ -19,10 +19,24 @@ Se nos pide asignarle un nombre al proyecto para poder guardarlo y comenzar a tr
 
 Se te va a abrir esta pestaña y vamos a configurar la app de la siguiente manera utilizando los componentes "button", "label", "textBox", y "FirebaseDB":
 ![image](https://user-images.githubusercontent.com/64823850/202488801-ca923017-38a7-4c7b-bd78-67d8e1c93a24.png)
-El componente "button" se va a usar para enviar la información a la base de datos
-El componente "label" se va a usar para identificar que se esta leyendo de la base de datos (texto que no va a cambiar).
-El componente "textBox" se va a usar para poder leer la información de la base de datos
-El componente "FireBaseDB" se va a usar para ingresar la información a la base de datos que serían la "FirebaseToken" y "FirebaseURL")
+* El componente "button" se va a usar para enviar la información a la base de datos
+* El componente "label" se va a usar para identificar que se esta leyendo de la base de datos (texto que no va a cambiar).
+* El componente "textBox" se va a usar para poder leer la información de la base de datos
+* El componente "FireBaseDB" se va a usar para ingresar la información a la base de datos que serían la "FirebaseToken" y "FirebaseURL")
 
-### Creación de de la app
+### Configuración de la base de datos de la app
+![image](https://user-images.githubusercontent.com/64823850/203875052-4903c240-d89c-4422-8344-512dcb86133f.png)
+
+En el apartado Components debemos de deslizar hasta el final para acceder a FirenaseDB1. Para que se despliegue la página de properties donde en FireBaseToken vamos a añadir el apiKey de nuestra base de datos, en Firebase URL el databaseURL de la base datos, y en projectBucket test que va a ser donde se van a encontrar los diferentes valores de la base de datos.
+
+### Configuración de los Blocks para el funcionamiento de la App
+Para recibir datos a la base de datos 
+
+![image](https://user-images.githubusercontent.com/64823850/203875112-f63e42df-5ebe-40cb-ab8d-bff7fae41dac.png)
+
+Para enviar datos a la base de datos
+
+
+
+
 
