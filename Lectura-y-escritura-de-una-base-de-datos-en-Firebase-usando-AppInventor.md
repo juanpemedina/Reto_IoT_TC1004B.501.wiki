@@ -1,8 +1,8 @@
 # Contenido
 * [¿Qué es AppInventor?](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-AppInventor#qu%C3%A9-es-appinventor)
-* [Configuración de la base de datos de la app
-](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-AppInventor#configuraci%C3%B3n-de-la-base-de-datos-de-la-app)
-* 
+* []()
+* [Configuración de la base de datos de la app](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-AppInventor#configuraci%C3%B3n-de-la-base-de-datos-de-la-app)
+* [Configuración de los Blocks para el funcionamiento de la App](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-AppInventor#configuraci%C3%B3n-de-los-blocks-para-el-funcionamiento-de-la-app)
 
 ## ¿Qué es AppInventor?
 
@@ -31,7 +31,7 @@ Se te va a abrir esta pestaña y vamos a configurar la app de la siguiente maner
 En el apartado Components debemos de deslizar hasta el final para acceder a FirenaseDB1. Para que se despliegue la página de properties donde en FireBaseToken vamos a añadir el apiKey de nuestra base de datos, en Firebase URL el databaseURL de la base datos, y en projectBucket test que va a ser donde se van a encontrar los diferentes valores de la base de datos.
 
 ### Configuración de los Blocks para el funcionamiento de la App
-Para recibir datos a la base de datos 
+Para recibir datos a la base de datos usamos el block when
 
 ![image](https://user-images.githubusercontent.com/64823850/203875112-f63e42df-5ebe-40cb-ab8d-bff7fae41dac.png)
 
