@@ -44,4 +44,11 @@ Utilizando la libreria Firebase_ESP_Client vamos a poder configurar la clave API
 
 <img width="569" alt="image" src="https://user-images.githubusercontent.com/88738102/203906462-2efeb40e-09bb-4f94-bc74-45a9334fa338.png">
 
-##Enviar información a Firebase
+
+## Enviar información a Firebase
+Para enviar en la database se tiene definir el nombre de lo que vamos a mandar y a donde lo vamos a mandar. En el ejemplo a continuacion mandaremos a el firebase un numero flotante aleatorio.
+
+<img width="522" alt="image" src="https://user-images.githubusercontent.com/88738102/203907158-af8a5982-41c2-47bc-b15d-9037a9f7b230.png">
+
+En esta imagen podemos ver como se mandan los datos a el firebase, tenemos que definir a que seccion de la base de datos en tiempo real se va a mandar. En este caso esa seccion se llama test. A su vez tenemos que darle nombre el dato, que vendria siendo float. Por ultimo en color verde es lo que vamos a mandar en si, en este caso es un numero aleatorio entre 0 y 100, pero podria ser cualquier tipo de variable. 
+
