@@ -7,15 +7,15 @@
 ## ESP32
 Para comenzar necesitamos una placa ESP32, esta placa es capaz de conectarse al internet y mandar información a traves de la red. 
 
-//Imagen del esp
+![image](https://user-images.githubusercontent.com/88738102/203906281-49532412-20fa-45e9-a85f-5545cdd4e197.png)
 
 En nuestro arduino IDE tenemos que instalar 2 librerias importantes para poder usar el ESP con firebase. Estas se llaman EspMQTTClient y Firebase Arduino Client Library for ESP8266 and ESP32
 
-//Imagen de las librerias
+<img width="912" alt="image" src="https://user-images.githubusercontent.com/88738102/203906302-8fa8d2e6-7a27-44fc-9470-d2154f0292e7.png">
 
 Es importante tambien asegurarnos que tengamos el modelo correcto de ESP32 en el apartado de placas, como se ve en la foto. 
 
-//Imagen de board
+<img width="854" alt="image" src="https://user-images.githubusercontent.com/88738102/203906316-1a8aee5e-9839-4ec4-adbc-559d307d2e59.png">
 
 Si ya tenemos conectado por usb a nuestra computadora el ESP32, podemos seguir con los siguientes pasos.
 
@@ -23,25 +23,25 @@ Si ya tenemos conectado por usb a nuestra computadora el ESP32, podemos seguir c
 
 En nuestro codigo, despues de haber importado las librerias necesarias
 
-//foto de librerias
+<img width="236" alt="image" src="https://user-images.githubusercontent.com/88738102/203906347-00bd9204-f98b-4b39-a423-8d3c1dd0189d.png">
 
 Podemos conectarnos a internet definiendo estos parametros
 
-//Foto de contraseña 
+<img width="284" alt="image" src="https://user-images.githubusercontent.com/88738102/203906377-ea700464-a1c4-4317-8fb7-f09544f94515.png">
 
 Donde ssid es el nombre de nuestra red. Identity es el usuario que se requiere para entrar a la red y password la contraseña. En el caso de redes privadas como las del Tec de Monterrey, tienen que ponerse estos parametros para que el ESP32 pueda ingresar a la red. 
 Con el siguiente codigo en el setup() vamos a poder utilizando las librerias de WPA2 ingresar a la red que definimos
 
-//Foto de codigo de red
+<img width="614" alt="image" src="https://user-images.githubusercontent.com/88738102/203906407-03f631f3-2c12-4f86-9ef2-2adf133b093a.png">
 
 ## Asignar nuestra base de datos en Firebase
 
 Para comenzar tenemos que definir cual es la clave API y el URL de nuestra database
 
-//foto define database url
+<img width="699" alt="image" src="https://user-images.githubusercontent.com/88738102/203906443-d59bb5cf-c806-4682-9581-eb698b87875c.png">
 
 Utilizando la libreria Firebase_ESP_Client vamos a poder configurar la clave API y el URL que definimos
 
-//foto conectar firebase 
+<img width="569" alt="image" src="https://user-images.githubusercontent.com/88738102/203906462-2efeb40e-09bb-4f94-bc74-45a9334fa338.png">
 
 ##Enviar información a Firebase
