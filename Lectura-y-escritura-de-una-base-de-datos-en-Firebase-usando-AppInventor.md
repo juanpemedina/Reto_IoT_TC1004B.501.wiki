@@ -1,6 +1,7 @@
 # Contenido
 * [¿Qué es AppInventor?](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-AppInventor#qu%C3%A9-es-appinventor)
-* 
+* [Configuración de la base de datos de la app
+](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-AppInventor#configuraci%C3%B3n-de-la-base-de-datos-de-la-app)
 * 
 
 ## ¿Qué es AppInventor?
