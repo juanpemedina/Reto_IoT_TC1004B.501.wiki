@@ -1,7 +1,7 @@
 # Contenido
 * [Descripción General](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-de-datos-de-sensores-usando-los-perif%C3%A9ricos-de-un-ESP32-(Conexiones)#descripci%C3%B3n-general)
 * [Sensores utilizados y Display](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-de-datos-de-sensores-usando-los-perif%C3%A9ricos-de-un-ESP32-(Conexiones)#sensores-utilizados-y-display)
-* Conexiones Realizadas
+* [Conexiones Realizadas](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-de-datos-de-sensores-usando-los-perif%C3%A9ricos-de-un-ESP32-(Conexiones)#conexiones-realizadas)
 
 ## Descripción General
 
