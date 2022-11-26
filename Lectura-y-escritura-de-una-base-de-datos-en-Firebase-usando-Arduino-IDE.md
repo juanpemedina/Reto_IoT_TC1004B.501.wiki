@@ -4,6 +4,7 @@
 * [Asignar nuestra base de datos en Firebase](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#asignar-nuestra-base-de-datos-en-firebase)
 * [Enviar información a Firebase](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#enviar-informaci%C3%B3n-a-firebase)
 * [Subir datos de los Sensores en Firebase](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-Arduino-IDE#subir-informaci%C3%B3n-de-los-sensores-a-firebase)
+* Leer datos de Firebase para enviarlos al Display de 7 Segmentos
 
 ## ESP32
 Para comenzar necesitamos una placa ESP32, esta placa es capaz de conectarse al internet y mandar información a traves de la red. 
@@ -54,3 +55,7 @@ Para enviar en la database se tiene definir el nombre de lo que vamos a mandar y
 En esta imagen podemos ver como se mandan los datos a el firebase, tenemos que definir a que seccion de la base de datos en tiempo real se va a mandar. En este caso esa seccion se llama test. A su vez tenemos que darle nombre el dato, que vendria siendo float. Por ultimo en color verde es lo que vamos a mandar en si, en este caso es un numero aleatorio entre 0 y 100, pero podria ser cualquier tipo de variable. 
 
 ## Subir datos de los Sensores a Firebase
+
+
+## Leer datos de Firebase para enviarlos al Display de 7 Segmentos
+
