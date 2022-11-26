@@ -55,7 +55,19 @@ Para enviar en la database se tiene definir el nombre de lo que vamos a mandar y
 En esta imagen podemos ver como se mandan los datos a el firebase, tenemos que definir a que seccion de la base de datos en tiempo real se va a mandar. En este caso esa seccion se llama test. A su vez tenemos que darle nombre el dato, que vendria siendo float. Por ultimo en color verde es lo que vamos a mandar en si, en este caso es un numero aleatorio entre 0 y 100, pero podria ser cualquier tipo de variable. 
 
 ## Subir datos de los Sensores a Firebase
+Con el ejemplo mostrado anteriormente ahora se implementa el uso de los sensores conectados al ESP32 para poder obtener datos de las 5 variables fisicas Temperatura, Humedad, Luz, Presencia y Distancia y subirlos a la Base de Datos en Firebase.
 
+### Sensor de Temperatura y Humedad relativa (DHT11)
+![DHT11](https://user-images.githubusercontent.com/118299453/204112579-e2653cd1-e6d7-4e66-a9d3-71f27ffadc96.jpg)
+
+### Sensor de Luz
+![Sensor de Luz](https://user-images.githubusercontent.com/118299453/204112607-1394aad5-f61b-45c6-83ff-f83aa7719bfb.jpg)
+
+### Sensor de movimiento (PIR)
+![sensor-de-movimiento-pir](https://user-images.githubusercontent.com/118299453/204112656-f25f59ab-1a83-4b74-9ed3-7a8da544e85e.jpg)
+
+### Sensor de Distancia Ultrasonico (HC-SR04)
+![sensor-ultrasonico-de-distancia-ping](https://user-images.githubusercontent.com/118299453/204112685-53eee273-4202-4021-911a-499519213c0f.jpg)
 
 ## Leer datos de Firebase para enviarlos al Display de 7 Segmentos
 
