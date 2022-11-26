@@ -5,6 +5,7 @@
 * [Configuración de los Blocks para el funcionamiento de la App](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/wiki/Lectura-y-escritura-de-una-base-de-datos-en-Firebase-usando-AppInventor#configuraci%C3%B3n-de-los-blocks-para-el-funcionamiento-de-la-app)
 
 ## ¿Qué es AppInventor?
+App inventor es un entorno de programación que permite crear aplicaciones móviles de forma muy sencilla y que sean totalmente funcionales para smartphones y tablets de dispositivos Android o iOS. App Inventor se ha creado como un software de programación profundamente visual e intuitivo
 
 ## ¿Cómo se configuró la aplicación de teléfono con AppInventor?
 ### Creación de de la app
