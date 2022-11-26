@@ -13,6 +13,7 @@ Se instala unicamente escribiendo en la consola:
 ## Lectura  y Escritura de Base de Datos usando Python 
 Para poder realizar la lectura de la Base de Datos de Firebase con Python, en primer lugar se recurre al uso de la libreria Pyrebase anteriormente mencionada, mediante el metodo mostrado.
 De esta manera se puede hacer uso del [codigo](https://github.com/juanpemedina/Reto_IoT_TC1004B.501/blob/main/reto.py) mostrado a continuacion:
+
 En el cual tras importarse la Libreria Pyrebase, se configura el acceso a la Firebase del Reto con una funcion Config la cual es inicializada para poder acceder a la Base de Datos, para luego concentrarse en leer los datos de la Base de Datos que se encuentren en la llave "test" para despues implementar un ciclo iterativo que recorre e imprime todos los elementos de "test".
 
 Asimismo, se encuentra un metodo que utilza condiciones "if" para actualizar la base de datos si se encuentra que el valor del elemento "digito" de la base de datos es mayor a 9, y actualiza el campo de "usuario" en respuesta con el texto "elemento mayor a 9".
