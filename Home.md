@@ -1,5 +1,6 @@
 ## Bienvenida
 Welcome to the Reto_IoT_TC1004B.501 wiki!
+Aqui se hallara el reporte en el que se explican los componentes que forman el funcionamiento del reto
 
 ##  Contenidos de la Wiki
 
