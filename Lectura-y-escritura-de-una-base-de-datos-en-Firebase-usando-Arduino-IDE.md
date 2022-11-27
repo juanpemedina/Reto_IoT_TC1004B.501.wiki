@@ -120,4 +120,16 @@ Y por ultimo se suben a la Base de Datos
 ![Distancia-Subir](https://user-images.githubusercontent.com/118299453/204158871-78e2039c-6043-417b-abab-2a96789e129c.png)
 
 ## Leer datos de Firebase para enviarlos al Display de 7 Segmentos
+Para poder llevar a cabo esta tarea, antes de leer el dato pertinente, se debe establecer la conexion entre el ESP32 y el Display. Por eso, en el codigo se encuentra la conexion de los Pines del ESP32 y el display ademas de la configuracion de las conexiones para mostrar el numero en el Display.
+![Display-Conexiones](https://user-images.githubusercontent.com/118299453/204159152-8d691fba-ac83-4f21-b3d7-30502d9c2f91.png)
 
+Posteriormente se inicia el en Setup al Display
+
+![Display-Setup](https://user-images.githubusercontent.com/118299453/204159181-73a7a632-c6f8-4f2c-ad34-1e52b052c340.png)
+
+Ahora, para poder interactuar con el Display, el reto solicita que se lea el valor de aquel elemento Digito hallado en la Base de Datos, para luego enviar este Digito al Display.
+![Display-Lectura](https://user-images.githubusercontent.com/118299453/204159231-a7d4f323-5012-422b-8c91-090824308973.png)
+
+Teniendo este valor en el codigo, lo colocamos dentro de la funcion del Display la cual, tomando en cuenta el numero recibido, escribira en el Display de 7 Segmentos dicho numero, si es mayor a 9, solo escribe una raya en medio.
+![Distancia-FuncA](https://user-images.githubusercontent.com/118299453/204159300-9beb4b22-1ad4-4ea1-89d0-e6f14f97febc.png)
+![Distancia-FuncB](https://user-images.githubusercontent.com/118299453/204159302-eef94c2c-f069-466f-b7e5-8ea896b46980.png)
