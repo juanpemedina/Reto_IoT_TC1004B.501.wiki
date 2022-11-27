@@ -107,5 +107,17 @@ Y subirlos a la Firebase
 ### Sensor de Distancia Ultrasonico (HC-SR04)
 ![sensor-ultrasonico-de-distancia-ping](https://user-images.githubusercontent.com/118299453/204112685-53eee273-4202-4021-911a-499519213c0f.jpg)
 
+Se indican los Pin conectados al ESP32
+![Distancia-Conexion](https://user-images.githubusercontent.com/118299453/204158857-20ef0f8b-d2cc-4470-b396-b0c184cecaf5.png)
+
+Se inicializa el sensor en el Setup 
+![Distancia-Iniciar](https://user-images.githubusercontent.com/118299453/204158862-bc625984-03f8-4297-98bc-1d237d3e3164.png)
+
+Se leen los datos 
+![Distancia-Datos](https://user-images.githubusercontent.com/118299453/204158865-99d4b612-670a-4ac4-b240-6a75ff0e413b.png)
+
+Y por ultimo se suben a la Base de Datos
+![Distancia-Subir](https://user-images.githubusercontent.com/118299453/204158871-78e2039c-6043-417b-abab-2a96789e129c.png)
+
 ## Leer datos de Firebase para enviarlos al Display de 7 Segmentos
 
