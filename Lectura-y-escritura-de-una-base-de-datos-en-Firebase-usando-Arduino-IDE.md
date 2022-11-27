@@ -77,6 +77,18 @@ Para finalmente subir los datos obtenidos por el sensor en la Base de Datos
 ### Sensor de Luz
 ![Sensor de Luz](https://user-images.githubusercontent.com/118299453/204112607-1394aad5-f61b-45c6-83ff-f83aa7719bfb.jpg)
 
+Igual que antes, se colocan los Pin correspondientes conectados al ESP32
+
+![Luz-Conexion](https://user-images.githubusercontent.com/118299453/204158400-a10d4c93-66ab-4ceb-a1ba-661f619e5a9a.png)
+
+Dentro del Ciclo para subir datos, se lee la luz por el sensor
+
+![Luz-Datos](https://user-images.githubusercontent.com/118299453/204158444-0a2979ca-e151-42b2-80ad-0a3ee7b7c8c3.png)
+
+Y por ultimo se sube a la Base de Datos
+
+![Luz-Subir](https://user-images.githubusercontent.com/118299453/204158452-ea5cd846-fd67-4b24-9faf-bdcab9c8bf48.png)
+
 ### Sensor de movimiento (PIR)
 ![sensor-de-movimiento-pir](https://user-images.githubusercontent.com/118299453/204112656-f25f59ab-1a83-4b74-9ed3-7a8da544e85e.jpg)
 
