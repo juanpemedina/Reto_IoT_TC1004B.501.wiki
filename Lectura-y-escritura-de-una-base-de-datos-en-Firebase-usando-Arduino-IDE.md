@@ -60,6 +60,19 @@ Con el ejemplo mostrado anteriormente ahora se implementa el uso de los sensores
 ### Sensor de Temperatura y Humedad relativa (DHT11)
 ![DHT11](https://user-images.githubusercontent.com/118299453/204112579-e2653cd1-e6d7-4e66-a9d3-71f27ffadc96.jpg)
 
+Primero se coloca en el codigo los Pin con el que el Sensor DHT11 se conecta al ESP32
+![DHT11-Conexion](https://user-images.githubusercontent.com/118299453/204157951-8409a5a6-ed09-44b5-b0b3-da4cf9add88a.png)
+
+Para luego inicializar la funcion del Sensor
+![DHT11-Iniciar](https://user-images.githubusercontent.com/118299453/204158030-466ffdb3-0405-40bb-beea-73c9ade52cbf.png)
+
+E iniciarlo dentro del Setup
+![DHT11-IniciarLOOP](https://user-images.githubusercontent.com/118299453/204158066-b0c5eb7b-7d71-497b-9135-4838455b7386.png)
+
+Para finalmente subir los datos obtenidos por el sensor en la Base de Datos
+![DHT11-Datos](https://user-images.githubusercontent.com/118299453/204158177-e576b70a-96c2-4624-91ab-39e5eda35b4b.png)
+![DHT11-Subir](https://user-images.githubusercontent.com/118299453/204158182-aacb7e21-d3be-4598-af2c-c54647ae3474.png)
+
 ### Sensor de Luz
 ![Sensor de Luz](https://user-images.githubusercontent.com/118299453/204112607-1394aad5-f61b-45c6-83ff-f83aa7719bfb.jpg)
 
