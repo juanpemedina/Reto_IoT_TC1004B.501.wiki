@@ -92,6 +92,18 @@ Y por ultimo se sube a la Base de Datos
 ### Sensor de movimiento (PIR)
 ![sensor-de-movimiento-pir](https://user-images.githubusercontent.com/118299453/204112656-f25f59ab-1a83-4b74-9ed3-7a8da544e85e.jpg)
 
+Primero se establecen las conexiones 
+![Presencia-Conexion](https://user-images.githubusercontent.com/118299453/204158602-a9344f0a-b443-44ec-b8b1-6d67665169cd.png)
+
+Para luego iniciar el Sensor en Setup
+![Presencia-Iniciar](https://user-images.githubusercontent.com/118299453/204158621-6ada856e-2f18-472a-a55d-6de322517eb4.png)
+
+Leer los datos de la Presencia
+![Presencia-Datos](https://user-images.githubusercontent.com/118299453/204158650-cf5ea745-c15d-4b3b-914c-ae786cc76be1.png)
+
+Y subirlos a la Firebase
+![Presencia-Sibur](https://user-images.githubusercontent.com/118299453/204158655-23b3f871-759c-4d3f-a421-f76067cbac33.png)
+
 ### Sensor de Distancia Ultrasonico (HC-SR04)
 ![sensor-ultrasonico-de-distancia-ping](https://user-images.githubusercontent.com/118299453/204112685-53eee273-4202-4021-911a-499519213c0f.jpg)
 
