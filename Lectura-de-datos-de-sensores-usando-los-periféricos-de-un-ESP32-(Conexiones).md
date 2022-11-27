@@ -43,6 +43,8 @@ En el Codigo la Conexion es:
 ![Display-Conexiones](https://user-images.githubusercontent.com/118299453/204159439-b84e3cf7-d12e-4c6b-9109-16da12bcbbef.png)
 
 ## Conexiones realizadas
+Con las Conexiones a los Pin establecidas anteriormente para mandar y recibir datos, y conexiones hacia el Voltaje para que los sensores, display y ESP32 funcionen correctamente se tienen las siguientes conexiones
+
 ![ConexionesD](https://user-images.githubusercontent.com/118299453/204113068-0127a24c-f9c3-4c53-9f4c-faee3d0c3964.jpeg)
 
 ![ConexionesE](https://user-images.githubusercontent.com/118299453/204113070-9d6dff91-3422-430f-9a29-501d50c020d0.jpeg)
@@ -57,3 +59,4 @@ En el Codigo la Conexion es:
 
 ![ConexionesC](https://user-images.githubusercontent.com/118299453/204113076-344ad138-f78e-4252-949b-a3e940c5ab43.jpeg)
 
+Todas estas, permiten el adecuado funcionamiento de nuestro codigo, y del reto en si.
