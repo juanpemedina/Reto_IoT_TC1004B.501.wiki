@@ -67,6 +67,7 @@ Para luego inicializar la funcion del Sensor
 ![DHT11-Iniciar](https://user-images.githubusercontent.com/118299453/204158030-466ffdb3-0405-40bb-beea-73c9ade52cbf.png)
 
 E iniciarlo dentro del Setup
+
 ![DHT11-IniciarLOOP](https://user-images.githubusercontent.com/118299453/204158066-b0c5eb7b-7d71-497b-9135-4838455b7386.png)
 
 Para finalmente subir los datos obtenidos por el sensor en la Base de Datos
