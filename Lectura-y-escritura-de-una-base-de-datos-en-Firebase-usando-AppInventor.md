@@ -38,6 +38,9 @@ Para recibir datos a la base de datos usamos el block when
 
 Para enviar datos a la base de datos
 
+![image](https://user-images.githubusercontent.com/64823850/204184210-1a6e120b-06cf-4f83-8f73-cb558eb6bc5f.png)
+
+
 
 
 
